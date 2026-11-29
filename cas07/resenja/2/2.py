@@ -13,7 +13,7 @@ if len(sys.argv) != 2:
 
 putanja = sys.argv[1]
 if not putanja.lower().endswith('.json'):
-sys.exit('Nije json')
+    sys.exit('Nije json')
 
 try:
     f = open(putanja, 'r')

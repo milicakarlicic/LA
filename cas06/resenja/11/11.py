@@ -17,8 +17,8 @@ with open(putanja_do_dat) as datoteka:
 # mr12127 -> 127/2012
 regex = r'<td>\s*([A-Z][a-z]+)\s+([A-Z][a-z]+)\s*</td>\s*'
 regex += r'<td>\s*m[rmips](\d{2})(\d{3})\s*</td>\s*'
-regex += r'<td>\s*(\d|[1-4]\d|50)\s*</td>\s*'
-regex += r'<td>\s*(\d|[1-4]\d|50)\s*</td>\s'
+regex += r'<td>\s*([1-4]\d|50|\d)\s*</td>\s*'
+regex += r'<td>\s*([1-4]\d|50|\d)\s*</td>\s'
 
 # [(ime prezime, indeks, ukupan broj poena), ...]
 studenti = []

@@ -1,0 +1,12 @@
+{
+    "azbuka" : "a -   b",
+    "stanja" : "0 1   2 3",
+    "pocetna_stanja" : "0",
+    "zavrsna_stanja" : "3 2",
+    "prelazi" : ["0,a,1",
+                "0, b, 2",
+                "1, a , 2",
+                "1 , b , 3",
+                "2 , a , 2",
+                "2 , b , 3"]
+}
